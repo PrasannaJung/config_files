@@ -1,0 +1,46 @@
+# FONT
+font-family = JetBrainsMono Nerd Font
+font-size = 14
+font-thicken = true
+font-feature = liga
+font-feature = calt
+
+# WINDOW PADDING (huge visual improvement)
+window-padding-x = 14
+window-padding-y = 14
+
+# CURSOR
+cursor-style = block
+cursor-style-blink = true
+cursor-color = #7aa2f7
+
+# THEME
+theme = TokyoNight Storm
+
+# TRANSPARENCY / GLASS EFFECT
+background-opacity = 0.90
+
+# SELECTION
+selection-background = #33467C
+selection-foreground = #c0caf5
+
+# SCROLLBACK
+scrollback-limit = 10000000
+
+# SHELL INTEGRATION
+shell-integration = detect
+
+# MAC/LINUX BLUR IF SUPPORTED
+background-blur-radius = 20
+
+# WINDOW DECORATION
+window-decoration = false
+fullscreen = true
+
+# COPY ON SELECT optional
+copy-on-select = true
+
+# MOUSE HIDE WHEN TYPING
+mouse-hide-while-typing = true
+
+# maximize
